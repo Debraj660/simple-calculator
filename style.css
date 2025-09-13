@@ -1,0 +1,53 @@
+*{
+    margin : 0 ;
+    padding : 0 ;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+
+}
+
+body{
+    width : 100%;
+    height : 100vh ;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+    background: linear-gradient(45deg, black, grey);
+}
+
+.calculator{
+    padding : 20px;
+    height : 400px ;
+    width : 300px ;
+    border : 2px solid grey;
+}
+
+.calculator .input input{
+    width : 100%;
+    height : 60px;
+    background-color : transparent;
+    border-radius : 10px;
+    border : 2px solid grey ;
+    font-size : 30px;
+    text-align : right;
+    box-sizing: border-box ;
+    color : white;
+}
+
+.calculator .keys{
+    margin: 5px ;
+}
+
+.keys button {
+    height : 55px;
+    width : 59px;
+    margin : 5px;
+    border-radius: 50%;
+    background-color: transparent;
+    color : white;
+    font-size : 20px;
+    box-shadow : -5px -5px 15px rgba(255, 255, 255,0.1);
+    border: none;
+    cursor : pointer;
+}
